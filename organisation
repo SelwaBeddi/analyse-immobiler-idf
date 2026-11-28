@@ -1,0 +1,22 @@
+
+analyse-immobilier-idf/
+│
+├── main/
+│   ├── README.md
+│   └── .gitignore
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   └── analyse_exploratoire.ipynb
+│
+├── sql/
+│   └── analyses.sql
+│
+├── powerbi/
+│   └── dashboard.pbix
+│
+└── images/
+    └── dashboard.png
